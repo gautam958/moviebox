@@ -1,5 +1,10 @@
 {
   "url": "https://relaxation-parents-editors-around.trycloudflare.com",
   "on": true,
-  "updatedAt": "2026-12-01T13:30:03.423Z"
+  "lan": [
+    "http://192.168.3.1:4400",
+    "http://192.168.1.18:4400",
+    "http://192.168.2.1:4400"
+  ],
+  "updatedAt": "2026-12-01T22:38:38.889Z"
 }
