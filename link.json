@@ -1,10 +1,10 @@
 {
-  "url": "https://ross-zoo-thomson-nov.trycloudflare.com",
+  "url": "https://prot-appreciation-rabbit-feelings.trycloudflare.com",
   "on": true,
   "lan": [
     "http://192.168.3.1:4400",
     "http://192.168.1.18:4400",
     "http://192.168.2.1:4400"
   ],
-  "updatedAt": "2026-12-10T15:51:03.006Z"
+  "updatedAt": "2026-12-10T19:49:01.149Z"
 }
